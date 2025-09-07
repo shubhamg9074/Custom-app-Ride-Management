@@ -1,0 +1,13 @@
+[
+ {
+  "amended_from": null,
+  "docstatus": 1,
+  "doctype": "Vehicle Ride",
+  "image": "/files/happy.jpg",
+  "make": "Testing",
+  "modified": "2025-08-11 12:48:40.030002",
+  "name": "Testing1",
+  "price_per_km": 2.0,
+  "type": "Testing"
+ }
+]
